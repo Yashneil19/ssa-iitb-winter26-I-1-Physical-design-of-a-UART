@@ -1,0 +1,10 @@
+[PASS] F1 reset
+[PASS] F2 transmit one byte
+[PASS] F3 receive one byte
+  F4: received=256 mismatches=0
+[PASS] F4 loopback 256 bytes
+[PASS] F5 framing error
+[PASS] F6 overrun
+-----------------------------------
+ALL TESTS PASSED (F1-F6)
+tb/tb_uart.v:186: $finish called at 422305000 (1ps)
