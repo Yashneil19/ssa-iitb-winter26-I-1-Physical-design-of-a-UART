@@ -1,0 +1,8 @@
+*.vcd
+*.gds
+*.oas
+work/
+rtl_work/
+modelsim.ini
+transcript
+__pycache__/
