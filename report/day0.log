@@ -1,0 +1,28 @@
+Day-0 check (I-1) -- Yashneil Rawat (24b3907)
+
+1. Crucible runs
+   Command: igny status   (WSL2, after `igny init`)
+   Output:
+     Usage: igny init|exit
+   Crucible could not complete the example flow:
+     - Windows (Git Bash): `igny workspace sync` -> "'gtkwave' 3.4.0 is not available for windows-x64".
+       `igny run make` -> "Binary 'make' is not provided by any tool bound to env 'amba_apb'".
+   Repository used: https://github.com/CRUCIBLE-WORKBENCH/apb-rtl-to-gds-sky130
+
+   OpenRoad was used to complete the flow
+   Outcome: fell back to OpenROAD-flow-scripts (the permitted fallback); see report/Generous_Run_Report.pdf.
+
+2. UART simulates; one-byte transmit shows the expected frame
+   Command: iverilog -g2012 -o /tmp/s tb/tb_one_byte.v rtl/uart.v rtl/uart_tx.v rtl/uart_rx.v && vvp /tmp/s
+   Expected on txd for 0xA5 (prescale 2, 16 clocks per bit): start 0, data 1 0 1 0 0 1 0 1, stop 1
+   Output from my run: <paste the vvp output here>
+   Full regression: results/Regression_log.txt (F1-F6 pass, 256 received, 0 mismatches)
+
+3. A flow reaches a final layout that opens in KLayout
+   Design: the UART itself, through ORFS on sky130hd (the gcd example was not run)
+   Result: synthesis to final GDS completed with no errors; layout 6_final.gds opened in KLayout
+   (report/Generous_Run_Report.pdf, Figure 1; log: results/generous_run.log)
+
+4. PDK
+   PDK: SkyWater SKY130 (sky130hd standard cells, via ORFS)
+   Files: <ORFS>/flow/platforms/sky130hd
