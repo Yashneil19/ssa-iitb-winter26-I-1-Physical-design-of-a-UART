@@ -16,11 +16,11 @@ Physical design of the fixed ORFS AXI-Stream UART (`uart`, `uart_tx`, `uart_rx`)
 |---|---|---|
 | F1-F6 pass, loopback of 256 random bytes with 0 mismatches | PASS | `results/Regression_log.txt` |
 | Flow configuration and SDC in the repo, relative paths | done | `flow/config.mk`, `flow/constraint.sdc` |
-| One generous-period run to a layout | done: 10 ns, 45% utilization, flow completed with no errors | `results/generous_run.log`, `report/Generous_Run_Report.pdf` |
+| One generous-period run to a layout | done: 10 ns, 30% utilization, flow completed with no errors | `results/generous_run.log`, `report/Generous_Run_Report.pdf` |
 | Day-0 check | done (Crucible failed, ORFS fallback used) | `results/day0.log` |
 | Predictions P1-P4 written before the sweep | `<fill: commit hash and date>` | `predictions/predictions.md` |
 
-### Generous-period run (10 ns, 45% utilization)
+### Generous-period run (10 ns, 30% utilization)
 | Metric | Value |
 |---|---|
 | Cell area after synthesis | 4562 µm² |
@@ -47,9 +47,6 @@ Physical design of the fixed ORFS AXI-Stream UART (`uart`, `uart_tx`, `uart_rx`)
 
 ## Licence
 Code, scripts and testbenches: Apache-2.0 (see `LICENSE`). Report, specification and figures: CC BY 4.0. Third-party files (the three UART sources, MIT): see `THIRD_PARTY.md`.
-
-## Demo
-`<link to a recording of five minutes or less, or: live demo>`
 
 ## AI-use disclosure
 Edit this so it is accurate for your work.
