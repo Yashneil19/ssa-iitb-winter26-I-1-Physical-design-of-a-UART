@@ -51,4 +51,4 @@ Code, scripts and testbenches: Apache-2.0 (see `LICENSE`). Report, specification
 ## AI-use disclosure
 - Testbench (`tb/`): the first draft of F1-F6 and the one-byte demo was written with AI assistance. I ran it on the RTL.
 - Tool set-up and debugging help (Crucible, Quartus/ModelSim): accelarated using AI, checked by running the commands myself.
-- Used to gain better reasons for P1 and P4 for the predictions.
+- Used to gain better reasons for P1 and P4 for the predictions and basic documentation template creation.
