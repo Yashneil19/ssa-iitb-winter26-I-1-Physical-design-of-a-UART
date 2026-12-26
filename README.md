@@ -28,7 +28,7 @@ Physical design of the fixed ORFS AXI-Stream UART (`uart`, `uart_tx`, `uart_rx`)
 | Setup / hold violations after CTS and after routing | none found |
 | Worst slack (timing-driven placement) | about +5.9 ns |
 | Setup WNS / TNS (final) | 0 |
-| Hold worst slack | 5.9 ns |
+| Setup worst slack | 5.9 ns |
 | Total power | 0.785 mW |
 | Global-route wirelength estimate | 18140 µm |
 | Detailed-routing violations (final iteration) | 0 (iterations: 257, 99, 142, 19, 0) |
@@ -49,6 +49,6 @@ Physical design of the fixed ORFS AXI-Stream UART (`uart`, `uart_tx`, `uart_rx`)
 Code, scripts and testbenches: Apache-2.0 (see `LICENSE`). Report, specification and figures: CC BY 4.0. Third-party files (the three UART sources, MIT): see `THIRD_PARTY.md`.
 
 ## AI-use disclosure
-Edit this so it is accurate for your work.
 - Testbench (`tb/`): the first draft of F1-F6 and the one-byte demo was written with AI assistance. I ran it on the RTL.
 - Tool set-up and debugging help (Crucible, Quartus/ModelSim): accelarated using AI, checked by running the commands myself.
+- Used to gain better reasons for P1 and P4 for the predictions.
