@@ -18,7 +18,7 @@ Physical design of the fixed ORFS AXI-Stream UART (`uart`, `uart_tx`, `uart_rx`)
 | Flow configuration and SDC in the repo, relative paths | done | `flow/config.mk`, `flow/constraint.sdc` |
 | One generous-period run to a layout | done: 10 ns, 30% utilization, flow completed with no errors | `results/generous_run.log`, `report/Generous_Run_Report.pdf` |
 | Day-0 check | done (Crucible failed, ORFS fallback used) | `results/day0.log` |
-| Predictions P1-P4 written before the sweep | `<fill: commit hash and date>` | `predictions/predictions.md` |
+| Predictions P1-P4 written before the sweep | `commited on December 21` | `predictions/predictions.md` |
 
 ### Generous-period run (10 ns, 30% utilization)
 | Metric | Value |
